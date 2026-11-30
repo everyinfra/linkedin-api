@@ -516,6 +516,12 @@ LinkedIn 有 12 个能力：关键词搜索、账号搜索、个人职业资料�
 }
 ```
 
+<!-- company-info -->
+## Company
+
+EveryInfra LLC · 30 N Gould St, Ste N, Sheridan, WY 82801, USA · +1 (307) 418-3419 · [everyinfra.com](https://everyinfra.com)
+<!-- /company-info -->
+
 ## License
 
 MIT
